@@ -1,5 +1,7 @@
 # AI Cloud Computer Infrastructure Comparison
 
+> **As of December 17, 2026** — Hardware specs, OS images, runtimes, and preinstalled packages in these managed cloud environments may change over time.
+
 A side-by-side comparison of the hardware specs, OS environments, runtimes, system packages, browsers, and Python libraries across all 5 inspected AI cloud computer Dockerfiles in this repository:
 
 - **Claude Duet** ([claude-duet.Dockerfile](./claude-duet.Dockerfile)) — Claude Code cloud container
